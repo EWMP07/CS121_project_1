@@ -8,4 +8,4 @@
 - How to use Git and GitHub 
 
 ## Something Interesting About Me 
-**I started playing golf recently!
+**I started playing golf recently!**
